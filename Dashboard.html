@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brothers Shop - Admin Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <div class="flex h-screen overflow-hidden">
+        <aside class="w-64 bg-slate-900 text-white hidden md:flex flex-col">
+            <div class="p-6 text-2xl font-bold border-b border-slate-800">
+                Brothers Shop
+            </div>
+            <nav class="flex-1 p-4 space-y-2">
+                <a href="#" class="block p-3 rounded bg-blue-600">Dashboard</a>
+                <a href="#" class="block p-3 rounded hover:bg-slate-800 transition">T-Shirts</a>
+                <a href="#" class="block p-3 rounded hover:bg-slate-800 transition">Watches</a>
+                <a href="#" class="block p-3 rounded hover:bg-slate-800 transition">Shirts</a>
+                <a href="#" class="block p-3 rounded hover:bg-slate-800 transition">Accessories</a>
+            </nav>
+            <div class="p-4 border-t border-slate-800 text-sm text-gray-400">
+                v1.0.4 Admin
+            </div>
+        </aside>
+
+        <main class="flex-1 overflow-y-auto p-8">
+            <header class="flex justify-between items-center mb-8">
+                <h1 class="text-3xl font-bold text-slate-800">Store Overview</h1>
+                <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                    + Add Product
+                </button>
+            </header>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-gray-500 text-sm uppercase font-semibold">Total Revenue</p>
+                    <h2 class="text-2xl font-bold mt-2">$12,450.00</h2>
+                    <span class="text-green-500 text-xs">↑ 12% from last month</span>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-gray-500 text-sm uppercase font-semibold">Active Orders</p>
+                    <h2 class="text-2xl font-bold mt-2">48</h2>
+                    <span class="text-blue-500 text-xs">8 pending shipping</span>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-gray-500 text-sm uppercase font-semibold">Top Category</p>
+                    <h2 class="text-2xl font-bold mt-2">Watches</h2>
+                    <span class="text-gray-400 text-xs">Premium Collection</span>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-gray-500 text-sm uppercase font-semibold">Inventory Alert</p>
+                    <h2 class="text-2xl font-bold mt-2">5 Items</h2>
+                    <span class="text-red-500 text-xs">Low stock: T-Shirts</span>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100">
+                <div class="p-6 border-b border-gray-100 font-bold text-lg">Recent Orders</div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead>
+                            <tr class="bg-gray-50 text-gray-500 text-sm uppercase">
+                                <th class="p-4">Customer</th>
+                                <th class="p-4">Product</th>
+                                <th class="p-4">Amount</th>
+                                <th class="p-4">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="order-table-body">
+                            </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
